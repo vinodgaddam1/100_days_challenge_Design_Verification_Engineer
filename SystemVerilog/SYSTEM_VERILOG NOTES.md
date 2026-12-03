@@ -85,7 +85,7 @@ Ans: "bit" is stored one-bit and it is a unsigned values and it is a 2-state  da
 
 Q2. What is the difference between int and integer?
 
-Ans:"bit" is stored one-bit and it is a unsigned values and it is a 2-state  data_type default value is "0" . logic is stored one-bit and it is a logic is a unsigned values and it is a 4-state data_type default value is "X".
+Ans:"int" is stored 32-bit and it is a signed values and it is a 2-state  data_type default value is "0" . interger is stored 32-bit and it is a l is a unsigned values and it is a 4-state data_type default value is "X".
 
 Q3. What is the output?
 
@@ -97,14 +97,25 @@ Q3. What is the output?
      $display("%0d", b);
     end
 
+output: 
+a=15
+b=1
     
 Q4. What is the range of a 5-bit signed variable?
 
+-16 to +15
+
 Q5. What is the range of a 6-bit unsigned variable?
+
+0 to 31
 
 Q6. Can bit store X and Z?
 
+NO,bit is a 2-state data type it is store only 0 or 1
+
 Q7. What is the size of real?
+
+the real size is 64
 
 module tb;
 
