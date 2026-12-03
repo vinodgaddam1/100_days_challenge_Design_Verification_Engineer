@@ -32,6 +32,7 @@ NOTE: all 4-state data types it's default value is "X"
 This is one of the most important concepts for RTL design and verification.
 🟢 Unsigned
 Unsigned numbers represent only non-negative values.
+
 <img width="723" height="147" alt="image" src="https://github.com/user-attachments/assets/b94a4fc2-c94d-497a-9c02-b3219e74ee9c" />
 
 🔴 Signed
@@ -68,8 +69,6 @@ SystemVerilog generally uses 2's complement representation for signed integral t
 | 11 | `time` | 64 bits | 4-state | Unsigned | X |
 
 Real Data Types:
-
-
 | S.No | Data Type | Size | Category | Example |
 |---:|---|---:|---|---|
 | 1 | `shortreal` | 32 bits | Floating-point | 10.5 |
@@ -82,11 +81,11 @@ Try answering these without looking at the answers.
 
 Q1. What is the difference between bit and logic?
 
-Ans: "bit" is stored one-bit and it is a unsigned values and it is a 2-state  data_type default value is "0" . logic is stored one-bit and it is a logic is a unsigned values and it is a 4-state data_type default value is "X"
+Ans: "bit" is stored one-bit and it is a unsigned values and it is a 2-state  data_type default value is "0" . logic is stored one-bit and it is a logic is a unsigned values and it is a 4-state data_type default value is "X".
 
 Q2. What is the difference between int and integer?
 
-Ans:
+Ans:"bit" is stored one-bit and it is a unsigned values and it is a 2-state  data_type default value is "0" . logic is stored one-bit and it is a logic is a unsigned values and it is a 4-state data_type default value is "X".
 
 Q3. What is the output?
 
