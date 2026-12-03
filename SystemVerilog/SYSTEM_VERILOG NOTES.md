@@ -77,15 +77,16 @@ Real Data Types:
 | 3 | `realtime` | 64 bits | Real-valued time | 12.5 |
 
 
-
 4. 🔥 Important Interview Questions
 Try answering these without looking at the answers.
 
 Q1. What is the difference between bit and logic?
 
-ANS: "bit" is stored one-bit and it is a signed  
+Ans: "bit" is stored one-bit and it is a unsigned values and it is a 2-state  data_type default value is "0" . logic is stored one-bit and it is a logic is a unsigned values and it is a 4-state data_type default value is "X"
 
 Q2. What is the difference between int and integer?
+
+Ans:
 
 Q3. What is the output?
 
@@ -115,8 +116,8 @@ module tb;
     a = 1'bx;
     b = 1'bx;
 
-    $display("a = %b", a);
-    $display("b = %b", b);
+ $display("a = %b", a);
+ $display("b = %b", b);
   end
 
 endmodule
